@@ -36,4 +36,4 @@ echo -e "${GREEN}${BOLD}opening WhatsApp..${RESET}"
 
 sleep 2
 
-xdg-open "https://www.wa.me/+${country_code}${number}?text=${text}"
+xdg-open "https://wa.me/+${country_code}${number}?text=${text}"
